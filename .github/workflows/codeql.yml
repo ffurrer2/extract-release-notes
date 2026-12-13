@@ -19,7 +19,7 @@ permissions:
 jobs:
   codeql:
     name: CodeQL
-    uses: ffurrer2/reusable-workflows/.github/workflows/codeql.yml@ced265add8c7f0c588e489a5eea2d78ed48ec8f9 # v1.8.0
+    uses: ffurrer2/reusable-workflows/.github/workflows/codeql.yml@d9d439f3735c43be36cb9ce41544b6fe021c514a # v1.10.0
     with:
       languages: '["javascript"]'
       config-file: .github/codeql/codeql-config.yml
