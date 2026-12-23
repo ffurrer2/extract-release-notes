@@ -19,4 +19,4 @@ permissions:
 jobs:
   yamllint:
     name: yamllint
-    uses: ffurrer2/reusable-workflows/.github/workflows/yamllint.yml@d9d439f3735c43be36cb9ce41544b6fe021c514a # v1.10.0
+    uses: ffurrer2/reusable-workflows/.github/workflows/yamllint.yml@57cde22a95642929d49ce5435a4f4d8ac187c2f1 # v1.11.0
